@@ -1,0 +1,55 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+<title>quiz app</title>
+    </head>
+    <body>
+        Q1.why we use &lt;br&gt; Element?<br>
+        <input type="radio" name="question1">to make texte bold<br>
+        <input type="radio" name="question1" id="correct1">to add breakline<br>
+        <input type="radio" name="question1">to make texte italic"<br>
+         Q2.comment selectionne t-on tous les elements qui ont la classe "btn"?<br>
+        <input type="radio" name="question2">#btn<br>
+        <input type="radio" name="question2" id="correct2">.btn<br>
+        <input type="radio" name="question2">btn<br>
+         Q3.ou doit-on placer la balise &lt;title&gt; dune page?<br>
+        <input type="radio" name="question3">body <br>
+        <input type="radio" name="question3"id="correct3">head<br>
+        <input type="radio" name="question3">main<br>
+         Q4.que fait display:flex sur un conteneur?<br>
+        <input type="radio" name="question4">transforme les element wn inline<br>  
+        <input type="radio" name="question4"id="correct4">permet dorganise les element de facon flexible et de les aligner facilement<br> 
+        <input type="radio" name="question4">change le coleur d'arriere plan<br>
+         Q5.que va afficher console.log(typeof  "42")?<br>
+        <input type="radio" name="question5">number<br>
+        <input type="radio" name="question5"id="correct5">string<br>
+        <input type="radio" name="question5">text<br>
+        <input type="submit"  name="submit" value="submit-quiz" onclick="result()"><h3 id="res"></h3>
+        <script type="text/javascript">
+             function result(){
+              var score=0;
+                if(document.getElementById('correct2').checked)
+            {
+                   score++;
+            }
+              if(document.getElementById('correct2').checked)
+            {
+                     score++;
+            }
+               if(document.getElementById('correct3').checked)
+            {
+                      score++;
+            }
+                   if(document.getElementById('correct4').checked)
+            {
+                      score++;
+            }
+                   if(document.getElementById('correct5').checked)
+            {
+                      score++;
+            }
+            document.getElementById("res").innerHTML="your score is:" + score +"/5"; 
+        }  
+        </script>
+    </body>
+</html>
